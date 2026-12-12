@@ -75,9 +75,10 @@ with a focus on enabling robotic agents, particularly bimanual systems, to perfo
       <strong>Jichuan Yu</strong><sup>*</sup>, Bowei Li<sup>*</sup>, Zhenran Tang, Guanxing Lu, Chuxiong Hu, Ruixuan Liu, and Changliu Liu<br>
       <em>*Equal Contributions</em>
     </div>
-    <div class="pub-venue">arXiv, 2026</div>
+    <div class="pub-venue">IEEE Robotics and Automation Letters, 2026</div>
     <div class="pub-links">
-      <a href="https://arxiv.org/abs/2605.07605">Paper</a>
+      <a href="https://ieeexplore.ieee.org/document/11839603">Paper</a>
+      <a href="https://arxiv.org/abs/2605.07605">arXiv</a>
       <a href="https://intelligent-control-lab.github.io/BrickCraft/">Project Website</a>
     </div>
   </div>

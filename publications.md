@@ -6,9 +6,11 @@ title: Publications
 
 
 ## Journal Paper
-- [J9] **J. Yu<sup>\*</sup>**, B. Li<sup>\*</sup>, Z. Tang, et al., [**"BrickCraft: Visuomotor Skill Composition with Situated Manual Guidance for Long-Horizon Interlocking Brick Assembly,"**](https://arxiv.org/abs/2605.07605) *arXiv*, 2026.
+- [J10] **J. Yu<sup>\*</sup>**, B. Li<sup>\*</sup>, Z. Tang, et al., [**"BrickCraft: Visuomotor Skill Composition with Situated Manual Guidance for Long-Horizon Interlocking Brick Assembly,"**](https://ieeexplore.ieee.org/document/11839603) *IEEE Robotics and Automation Letters*, Early Access, 2026.
 
-- [J8] **J. Yu**, J. Yan, Z. Jin, C. Hu, and Z. Wang, [**"Multi-Priority Reactive Motion Control for Safe and Coordinated Dual-Arm Manipulation in Dynamic Environments,"**](https://ieeexplore.ieee.org/abstract/document/11489492) *IEEE Robotics and Automation Letters*, 2026.
+- [J9] Y. Wang, C. Hu, R. Zhou, **J. Yu**, S. Lin, and Z. Li, [**"Online Time-Optimal Path Parameterization With Third-Order Constraints Based on Sequential Linear Programming,"**](https://ieeexplore.ieee.org/abstract/document/11535835) *IEEE Transactions on Industrial Informatics*, vol. 22, no. 9, pp. 7728–7739, 2026.
+
+- [J8] **J. Yu**, J. Yan, Z. Jin, C. Hu, and Z. Wang, [**"Multi-Priority Reactive Motion Control for Safe and Coordinated Dual-Arm Manipulation in Dynamic Environments,"**](https://ieeexplore.ieee.org/abstract/document/11489492) *IEEE Robotics and Automation Letters*, vol. 11, no. 6, pp. 7596–7603, 2026.
 
 - [J7] Y. Liang, Z. Wang, Y. Wang, **J. Yu**, et al. [**"Long short term robot safe control framework based on hidden action space heuristic soft actor–critic,"**](https://www.sciencedirect.com/science/article/pii/S0736584525001619). *Robotics and Computer-Integrated Manufacturing*, vol. 98, p. 103107, 2026.
 
@@ -35,6 +37,8 @@ title: Publications
 
 - [C1] L. Liu, C. Hu, **J. Yu**, et al., [**"Odors Can Be Amplified by Noses: Sensitivity Enhancing Bio-Inspired Nasal Structures for Micro Cataluminescence Gas Sensors,"**](https://ieeexplore.ieee.org/abstract/document/10325229) in *2023 IEEE SENSORS*, Vienna, Austria, 2023.
 
+---
 
+## Preprint
 
-
+- [P1] **J. Yu**, Z. Xiao, Z. Wang, R. Liu, C. Liu, and C. Hu, [**"BrickCraft-Duo: Efficient Dual-Arm Skill Learning and Refinement for Compositional Long-Horizon Assembly,"**](https://arxiv.org/abs/2609.28281) *arXiv*, 2026.
