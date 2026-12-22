@@ -6,7 +6,7 @@ title: Publications
 
 
 ## Journal Paper
-- [J10] **J. Yu<sup>\*</sup>**, B. Li<sup>\*</sup>, Z. Tang, et al., [**"BrickCraft: Visuomotor Skill Composition with Situated Manual Guidance for Long-Horizon Interlocking Brick Assembly,"**](https://ieeexplore.ieee.org/document/11839603) *IEEE Robotics and Automation Letters*, Early Access, 2026.
+- [J10] **J. Yu<sup>\*</sup>**, B. Li<sup>\*</sup>, Z. Tang, et al., [**"BrickCraft: Visuomotor Skill Composition With Situated Manual Guidance for Long-Horizon Interlocking Brick Assembly,"**](https://ieeexplore.ieee.org/document/11839603) *IEEE Robotics and Automation Letters*, vol. 12, no. 2, pp. 1809–1816, 2027.
 
 - [J9] Y. Wang, C. Hu, R. Zhou, **J. Yu**, S. Lin, and Z. Li, [**"Online Time-Optimal Path Parameterization With Third-Order Constraints Based on Sequential Linear Programming,"**](https://ieeexplore.ieee.org/abstract/document/11535835) *IEEE Transactions on Industrial Informatics*, vol. 22, no. 9, pp. 7728–7739, 2026.
 

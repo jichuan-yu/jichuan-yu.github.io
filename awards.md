@@ -7,6 +7,7 @@ title: Awards
 
 ## Scholarships
 
+- **XPENG Talent Scholarship** (Comprehensive Scholarship, Tsinghua University) - 2026
 - **National Scholarship** for Postgraduates (Top 2%) - 2023
 - Tsinghua Outstanding Social Practice Scholarship for Postgraduates - 2023 
 - Tsinghua Comprehensive Excellence Scholarship - 2020

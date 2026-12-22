@@ -70,16 +70,17 @@ with a focus on enabling robotic agents, particularly bimanual systems, to perfo
     <img src="/images/research/BrickCraft.gif" alt="BrickCraft">
   </div>
   <div class="pub-title">
-    <h3>BrickCraft: Visuomotor Skill Composition with Situated Manual Guidance for Long-Horizon Interlocking Brick Assembly</h3>
+    <h3>BrickCraft: Visuomotor Skill Composition With Situated Manual Guidance for Long-Horizon Interlocking Brick Assembly</h3>
     <div class="pub-authors">
       <strong>Jichuan Yu</strong><sup>*</sup>, Bowei Li<sup>*</sup>, Zhenran Tang, Guanxing Lu, Chuxiong Hu, Ruixuan Liu, and Changliu Liu<br>
       <em>*Equal Contributions</em>
     </div>
-    <div class="pub-venue">IEEE Robotics and Automation Letters, 2026</div>
+    <div class="pub-venue">IEEE Robotics and Automation Letters, 2027</div>
     <div class="pub-links">
       <a href="https://ieeexplore.ieee.org/document/11839603">Paper</a>
       <a href="https://arxiv.org/abs/2605.07605">arXiv</a>
       <a href="https://intelligent-control-lab.github.io/BrickCraft/">Project Website</a>
+      <a href="https://github.com/intelligent-control-lab/BrickCraft">Code</a>
     </div>
   </div>
 </div>
